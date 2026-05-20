@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Milyoner Premium",
+    "slug": "milyoner-premium",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#03040b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.milyoner.premium",
+      "buildNumber": "1.0.0"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#03040b"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d012d783-9d62-4394-9a22-3bd2da44cc44"
+      }
+    },
+    "owner": "ugurer"
+  }
+}
